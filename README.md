@@ -50,6 +50,20 @@ qualified time, RF readiness, operating mode, configuration-session state and
 the scheduler safety gates. Manual TX ON grants permission only; it never forces
 a frame or bypasses those conditions.
 
+## Web Interface Preview
+
+These screenshots were captured from the browser interface of a running ESP32
+DEVELOPMENT device. The private LAN address in the Dashboard was redacted; no
+operating or configuration values were changed for the capture.
+
+### Dashboard
+
+![WSPR Beacon 2.0 Dashboard](docs/images/dashboard.png)
+
+### Configuration
+
+![WSPR Beacon 2.0 Configuration](docs/images/configuration.png)
+
 ## Quick start from source
 
 This repository contains source code and does not distribute precompiled

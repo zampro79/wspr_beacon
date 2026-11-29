@@ -5,9 +5,27 @@ RF characteristics that still require physical verification. It is not a
 complete schematic and does not authorize on-air transmission. The definitive
 MCU pin definitions are in `include/BoardConfig.h`.
 
+## Functional architecture
+
+Revision 0.2 diagrams describe the functional architecture and firmware signal
+assignments. They are not complete electrical schematics, physical pinout
+drawings or hardware certification. Supply rails, logic levels, pull-ups and
+the external RF path require verification on the actual hardware.
+
+![H01 — Hardware architecture](images/diagrams/H01-hardware-architecture.svg)
+
+PPS support and input GPIO assignments remain implemented in firmware. The
+project author confirmed that PPS is physically unavailable in the current
+hardware configuration, so the assigned ESP8266 D5/GPIO14 and ESP32 GPIO26 PPS
+inputs are not connected in that configuration. NMEA alone does not authorize
+transmission; qualified NTP remains an experimental alternative where permitted
+by the operating mode and other safety gates.
+
 ## Platforms
 
 ### AZDelivery NodeMCU Amica V2 / ESP-12F
+
+![H02 — ESP8266 wiring](images/diagrams/H02-esp8266-wiring.svg)
 
 This is a primary development platform, the planned target of the first binary
 release, and uses PlatformIO board `nodemcuv2`.
@@ -34,6 +52,8 @@ before firmware startup is hardware-controlled and is not covered by this
 software guarantee.
 
 ### ESP32 Dev Module
+
+![H03 — ESP32 wiring](images/diagrams/H03-esp32-wiring.svg)
 
 This is a primary development platform sharing the firmware core with ESP8266.
 The tested board identifies as an ESP32-D0WD-V3 revision 3.0 with 4 MiB flash
@@ -249,6 +269,8 @@ credentials in the portal also remains to be checked on this firmware. General
 firmware hardware validation and public-release status are unchanged.
 
 ## RF chain, filtering and verification
+
+![H04 — RF signal path](images/diagrams/H04-rf-signal-path.svg)
 
 Si5351A CLK0 is a harmonic-rich digital source, not a complete transmitter.
 Before an antenna is connected, the RF chain requires:

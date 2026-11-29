@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 805" width="1280" height="805" role="img" aria-labelledby="title desc"><title id="title">ESP32 wiring diagram</title><desc id="desc">Firmware signal assignments · module-level view, not physical header positions. Preliminary drawing, based on hardware audit.</desc>
+<defs><marker id="a-bg" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#F7F9FA"/></marker><marker id="a-white" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#FFFFFF"/></marker><marker id="a-ink" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#1C2B33"/></marker><marker id="a-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#52616B"/></marker><marker id="a-border" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#C9D6DC"/></marker><marker id="a-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#285D73"/></marker><marker id="a-sda" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#2366A5"/></marker><marker id="a-scl" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#28734C"/></marker><marker id="a-uart" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#A65A13"/></marker><marker id="a-pps" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#794B9A"/></marker><marker id="a-rf" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#923E55"/></marker><marker id="a-power" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#B13E3E"/></marker></defs>
+<rect x="0" y="0" width="1280" height="805" rx="0" fill="#F7F9FA" stroke="none" stroke-width="1.5"/>
+<text x="38" y="37" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start">WSPR Beacon 2.0  /  HARDWARE</text>
+<text x="1242" y="37" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">H03  ·  REV 0.2</text>
+<text x="38" y="80" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start">ESP32 wiring diagram</text>
+<text x="38" y="106" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Firmware signal assignments · module-level view, not physical header positions</text>
+<polyline points="38,123 1242,123" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<rect x="38" y="150" width="265" height="230" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="54" y="179" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">GPS receiver</text>
+<text x="54" y="201" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">NEO-6M compatible</text>
+<rect x="416" y="150" width="286" height="394" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5"/>
+<text x="432" y="179" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ESP32 controller</text>
+<text x="432" y="201" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">ESP32 Dev Module</text>
+<text x="285" y="237" fill="#A65A13" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end">TX</text>
+<text x="433" y="237" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">GPIO16 / RX2</text>
+<polyline points="303,232 416,232" fill="none" stroke="#A65A13" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#a-uart)"/>
+<text x="359" y="223" fill="#A65A13" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">NMEA</text>
+<text x="285" y="287" fill="#A65A13" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end">RX</text>
+<text x="433" y="287" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">GPIO17 / TX2</text>
+<polyline points="416,282 303,282" fill="none" stroke="#A65A13" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#a-uart)"/>
+<text x="359" y="273" fill="#A65A13" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">optional</text>
+<text x="285" y="337" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end">PPS unavailable</text>
+<text x="433" y="337" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">GPIO26 · NC</text>
+<text x="55" y="360" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">UART 9600 baud · 8N1</text>
+<rect x="876" y="150" width="300" height="145" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5"/>
+<text x="892" y="179" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">Si5351A</text>
+<text x="892" y="201" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">I²C address 0x60</text>
+<rect x="876" y="381" width="300" height="145" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="892" y="410" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">OLED display</text>
+<text x="892" y="432" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">SSD1306 · I²C 0x3C</text>
+<text x="893" y="230" fill="#2366A5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">SDA</text>
+<text x="893" y="265" fill="#28734C" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">SCL</text>
+<text x="893" y="461" fill="#2366A5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">SDA</text>
+<text x="893" y="496" fill="#28734C" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">SCL</text>
+<text x="685" y="267" fill="#2366A5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">GPIO21 · SDA</text>
+<text x="685" y="308" fill="#28734C" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">GPIO22 · SCL</text>
+<polyline points="754,225 754,456" fill="none" stroke="#2366A5" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="802,260 802,491" fill="none" stroke="#28734C" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="702,262 754,262" fill="none" stroke="#2366A5" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="754,225 876,225" fill="none" stroke="#2366A5" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="702,303 802,303" fill="none" stroke="#F7F9FA" stroke-width="9"/>
+<polyline points="702,303 802,303" fill="none" stroke="#28734C" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="802,260 876,260" fill="none" stroke="#28734C" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="802,491 876,491" fill="none" stroke="#28734C" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="754,456 876,456" fill="none" stroke="#F7F9FA" stroke-width="9"/>
+<polyline points="754,456 876,456" fill="none" stroke="#2366A5" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="754" cy="262" r="4" fill="#2366A5"/>
+<circle cx="802" cy="303" r="4" fill="#28734C"/>
+<text x="824" y="350" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start">Shared I²C</text>
+<text x="1160" y="241" fill="#923E55" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="end">CLK0</text>
+<polyline points="1176,236 1240,236" fill="none" stroke="#923E55" stroke-width="3" stroke-linejoin="round" marker-end="url(#a-rf)"/>
+<text x="1210" y="225" fill="#923E55" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">RF</text>
+<text x="1210" y="260" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">H04</text>
+<polyline points="433,365 685,365" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="433" y="390" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start">Local I/O</text>
+<text x="433" y="415" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">GPIO25 · button, active low</text>
+<text x="433" y="438" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">GPIO2 · status LED, active high</text>
+<text x="433" y="461" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Physical button / LED to verify</text>
+<text x="433" y="515" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start">3.3 V GPIO logic</text>
+<rect x="38" y="406" width="265" height="138" rx="8" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5"/>
+<text x="54" y="432" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start">Platform notes</text>
+<text x="54" y="456" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">GPIO26: PPS input unused</text>
+<text x="54" y="476" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">PPS not available.</text>
+<text x="54" y="496" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Check board variant and GPIO2</text>
+<text x="54" y="516" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">boot / LED behavior.</text>
+<rect x="38" y="568" width="1204" height="128" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5"/>
+<text x="54" y="595" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Electrical details to verify before wiring</text>
+<text x="54" y="622" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Supply each module from a verified compatible rail; use a common GND reference. Exact VCC/VIN and GND terminals are not established.</text>
+<text x="54" y="645" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Check GPS signal levels and I²C pull-ups / level shifting. Do not expose MCU GPIO to 5 V pull-ups.</text>
+<text x="54" y="668" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Pin labels above are logical assignments, not a physical connector pinout. RF path beyond CLK0 and reset transients remain unverified.</text>
+<polyline points="45,724 73,724" fill="none" stroke="#A65A13" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="81" y="729" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">UART</text>
+<polyline points="134,724 162,724" fill="none" stroke="#2366A5" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="170" y="729" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">SDA</text>
+<polyline points="216,724 244,724" fill="none" stroke="#28734C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="252" y="729" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">SCL</text>
+<polyline points="298,724 326,724" fill="none" stroke="#923E55" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="334" y="729" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">RF</text>
+<polyline points="373,724 401,724" fill="none" stroke="#52616B" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="409" y="729" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">Optional link / module</text>
+<text x="1238" y="729" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Dot = junction · gap = no connection</text>
+<polyline points="38,761 1242,761" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="38" y="783" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">Basis: hardware audit · BoardConfig.h · HARDWARE.md · main.cpp</text>
+<text x="1242" y="783" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end">DRAFT  /  NOT AN ELECTRICAL SCHEMATIC</text>
+</svg>

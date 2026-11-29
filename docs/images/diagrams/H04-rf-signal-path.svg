@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 765" width="1240" height="765" role="img" aria-labelledby="title desc"><title id="title">RF signal path</title><desc id="desc">Firmware-controlled output and external RF design boundary. Preliminary drawing, based on hardware audit.</desc>
+<defs><marker id="a-bg" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#F7F9FA"/></marker><marker id="a-white" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#FFFFFF"/></marker><marker id="a-ink" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#1C2B33"/></marker><marker id="a-muted" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#52616B"/></marker><marker id="a-border" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#C9D6DC"/></marker><marker id="a-blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#285D73"/></marker><marker id="a-sda" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#2366A5"/></marker><marker id="a-scl" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#28734C"/></marker><marker id="a-uart" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#A65A13"/></marker><marker id="a-pps" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#794B9A"/></marker><marker id="a-rf" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#923E55"/></marker><marker id="a-power" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7 z" fill="#B13E3E"/></marker></defs>
+<rect x="0" y="0" width="1240" height="765" rx="0" fill="#F7F9FA" stroke="none" stroke-width="1.5"/>
+<text x="38" y="37" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start">WSPR Beacon 2.0  /  HARDWARE</text>
+<text x="1202" y="37" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="end">H04  ·  REV 0.2</text>
+<text x="38" y="80" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start">RF signal path</text>
+<text x="38" y="106" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Firmware-controlled output and external RF design boundary</text>
+<polyline points="38,123 1202,123" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<rect x="38" y="158" width="285" height="220" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5"/>
+<text x="54" y="187" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">Microcontroller</text>
+<text x="54" y="209" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">WSPR Type 1 firmware</text>
+<text x="54" y="240" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">162 symbols · 4 tones</text>
+<text x="54" y="267" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Nominal tone spacing: 1.46 Hz</text>
+<text x="54" y="294" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Frequency and TX gate control</text>
+<text x="54" y="321" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Output disabled during setup</text>
+<rect x="412" y="158" width="315" height="220" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5"/>
+<text x="428" y="187" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">Si5351A synthesizer</text>
+<text x="428" y="209" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Software configuration</text>
+<text x="428" y="240" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Reference: 25 MHz</text>
+<text x="428" y="267" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Crystal load setting: 8 pF</text>
+<text x="428" y="294" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">CLK0 enabled at TX slot</text>
+<text x="428" y="321" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Drive setting: 8 mA</text>
+<polyline points="323,259 412,259" fill="none" stroke="#2366A5" stroke-width="3" stroke-linejoin="round" marker-end="url(#a-sda)"/>
+<text x="367" y="247" fill="#2366A5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">I²C</text>
+<rect x="824" y="158" width="378" height="220" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="842" y="188" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">External RF network</text>
+<text x="842" y="211" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Required design / not verified as installed</text>
+<text x="842" y="247" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">• Band-appropriate low-pass filtering</text>
+<text x="842" y="275" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">• Matching and suitable RF load</text>
+<text x="842" y="303" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">• Buffer / amplifier if required</text>
+<text x="842" y="331" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">• Verify power, frequency and harmonics</text>
+<polyline points="727,259 824,259" fill="none" stroke="#923E55" stroke-width="3" stroke-linejoin="round" marker-end="url(#a-rf)"/>
+<text x="776" y="247" fill="#923E55" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">CLK0</text>
+<rect x="38" y="408" width="1164" height="151" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5"/>
+<text x="54" y="437" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">Nominal tone-zero frequencies</text>
+<text x="54" y="462" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Firmware band plan · MHz · not measured</text>
+<text x="54" y="501" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">40 m</text>
+<text x="54" y="529" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">7.040100</text>
+<polyline points="210,478 210,542" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="218" y="501" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">30 m</text>
+<text x="218" y="529" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">10.140200</text>
+<polyline points="374,478 374,542" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="382" y="501" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">20 m</text>
+<text x="382" y="529" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">14.097100</text>
+<polyline points="538,478 538,542" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="546" y="501" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">17 m</text>
+<text x="546" y="529" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">18.106100</text>
+<polyline points="702,478 702,542" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="710" y="501" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">15 m</text>
+<text x="710" y="529" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">21.096100</text>
+<polyline points="866,478 866,542" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="874" y="501" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">12 m</text>
+<text x="874" y="529" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">24.926100</text>
+<polyline points="1030,478 1030,542" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="1038" y="501" fill="#285D73" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">10 m</text>
+<text x="1038" y="529" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">28.126100</text>
+<rect x="38" y="582" width="1164" height="118" rx="10" fill="#FFFFFF" stroke="#C9D6DC" stroke-width="1.5"/>
+<text x="54" y="609" fill="#1C2B33" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Validation boundary</text>
+<text x="54" y="637" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">CLK0 contains harmonics. The actual external RF circuit, component values, impedance and antenna connection are not documented.</text>
+<text x="54" y="660" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">The 8 mA drive setting is not a measured RF output power. The power encoded in WSPR messages is not a power measurement.</text>
+<text x="54" y="683" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Actual frequency depends on selection and offset. Verify spectrum, output power and load before connecting an antenna.</text>
+<polyline points="38,721 1202,721" fill="none" stroke="#C9D6DC" stroke-width="1" stroke-linejoin="round"/>
+<text x="38" y="743" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">Basis: hardware audit · Si5351RfDriver.cpp · BandPlan.cpp · HARDWARE.md</text>
+<text x="1202" y="743" fill="#52616B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end">DRAFT  /  NOT AN ELECTRICAL SCHEMATIC</text>
+</svg>
